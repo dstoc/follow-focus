@@ -4,7 +4,9 @@
   "bump-patch-for-minor-pre-major": true,
   "packages": {
     ".": {
-      "release-type": "rust"
+      "release-type": "rust",
+      "draft": true,
+      "force-tag-creation": true
     }
   }
 }
